@@ -1,5 +1,26 @@
+## v0.2.0
+#### 26 September 2018
+* [feature] Categories ([pull request](https://github.com/gabrieltanchen/finance-web/pull/38)) ([commit](https://github.com/gabrieltanchen/finance-web/commit/332aabdb3a6d0716296586abd93d4d810ed81409))
+* [devDependency] Updated babel-eslint to 10.0.0 ([pull request](https://github.com/gabrieltanchen/finance-web/pull/50)) ([commit](https://github.com/gabrieltanchen/finance-web/commit/76b100d8bcea74d16ee96101b8bc20f11ed356cc))
+* [devDependency] Updated broccoli-asset-rev to 3.0.0 ([pull request](https://github.com/gabrieltanchen/finance-web/pull/29)) ([commit](https://github.com/gabrieltanchen/finance-web/commit/7cccf12c5df80ce32954edba872da12bacb0b5d2))
+* [devDependency] Updated ember-ajax to 3.1.1 ([pull request](https://github.com/gabrieltanchen/finance-web/pull/36)) ([commit](https://github.com/gabrieltanchen/finance-web/commit/eaf0c56ba7c4ba79e5c487e02a0998e2f9bffc58))
+* [devDependency] Updated ember-changeset-validations to 1.3.1 ([pull request](https://github.com/gabrieltanchen/finance-web/pull/47)) ([commit](https://github.com/gabrieltanchen/finance-web/commit/afb5a21b98f4a1c66ed5c3456e49e7294cb650da))
+* [devDependency] Updated ember-cli to 3.4.3 ([pull request](https://github.com/gabrieltanchen/finance-web/pull/40)) ([commit](https://github.com/gabrieltanchen/finance-web/commit/141c41002c0a12d21101a5420b57e9aa2f096279))
+* [devDependency] Updated ember-cli-babel to 7.1.2 ([pull request](https://github.com/gabrieltanchen/finance-web/pull/49)) ([commit](https://github.com/gabrieltanchen/finance-web/commit/c6c2f6ce20d75854ea1225187fd8201b2f4c2199))
+* [devDependency] Updated ember-cli-htmlbars to 3.0.0 ([pull request](https://github.com/gabrieltanchen/finance-web/pull/45)) ([commit](https://github.com/gabrieltanchen/finance-web/commit/0a76fc1136e75d498607e8d4d420e920ec9fcbfc))
+* [devDependency] Updated ember-cli-mirage to 0.4.9 ([pull request](https://github.com/gabrieltanchen/finance-web/pull/46)) ([commit](https://github.com/gabrieltanchen/finance-web/commit/07a4b800569d15e40acbfc05536894d7eb730284))
+* [devDependency] Updated ember-data to 3.4.2 ([pull request](https://github.com/gabrieltanchen/finance-web/pull/44)) ([commit](https://github.com/gabrieltanchen/finance-web/commit/5d6c9a4fde29d09223136c7336db045f5b68dd9e))
+* [devDependency] Updated ember-inject-live-reload to 1.8.2 ([pull request](https://github.com/gabrieltanchen/finance-web/pull/42)) ([commit](https://github.com/gabrieltanchen/finance-web/commit/1128de4e85a1ee2a6616de5ac338cfe2e2b6cfc9))
+* [devDependency] Updated ember-page-title to 4.0.5 ([pull request](https://github.com/gabrieltanchen/finance-web/pull/43)) ([commit](https://github.com/gabrieltanchen/finance-web/commit/b6cc44cffe7bec760eb03d6b2930bbf438e87888))
+* [devDependency] Updated ember-resolver to 5.0.1 ([pull request](https://github.com/gabrieltanchen/finance-web/pull/41)) ([commit](https://github.com/gabrieltanchen/finance-web/commit/c899ce622c699328edea99c3d61b8440b3d74cfd))
+* [devDependency] Updated ember-source to 3.4.3 ([pull request](https://github.com/gabrieltanchen/finance-web/pull/39)) ([commit](https://github.com/gabrieltanchen/finance-web/commit/1dbe1ccd3091f1de14e013ed7889a293ed928aa1))
+* [devDependency] Updated eslint-config-airbnb to 17.1.0 ([pull request](https://github.com/gabrieltanchen/finance-web/pull/31)) ([commit](https://github.com/gabrieltanchen/finance-web/commit/b5450d267f7ba9f86a107c4482d5b1d428a97d2f))
+* [devDependency] Updated eslint-plugin-react to 7.11.1 ([pull request](https://github.com/gabrieltanchen/finance-web/pull/48)) ([commit](https://github.com/gabrieltanchen/finance-web/commit/32aa0f907381d1630bbaba065100dc5d9c864478))
+
+***
+
 ## v0.1.0
-#### 18 July, 2018
+#### 18 July 2018
 
 * [feature] Code Climate integration ([pull request](https://github.com/gabrieltanchen/finance-web/pull/1)) ([commit](https://github.com/gabrieltanchen/finance-web/commit/937948d3a7df10b7566cf697dc1f3275954eb6a0))
 * [feature] Travis CI integration ([pull request](https://github.com/gabrieltanchen/finance-web/pull/2)) ([commit](https://github.com/gabrieltanchen/finance-web/commit/836539c5be6c8058b5e8cc57e242cbffedf4c3e3))
