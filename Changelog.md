@@ -1,3 +1,18 @@
+## v0.3.0
+#### 9 October 2018
+* [feature] Vendors ([pull request](https://github.com/gabrieltanchen/finance-web/pull/59)) ([commit](https://github.com/gabrieltanchen/finance-web/commit/93ee5602e44ce2b361c8a235c3212d6c35b79e27))
+* [devDependency] Updated @fortawesome/ember-fontawesome to 0.1.8 ([pull request](https://github.com/gabrieltanchen/finance-web/pull/53)) ([commit](https://github.com/gabrieltanchen/finance-web/commit/95624ba594ee7829127555176c648c0b8ceb3791))
+* [devDependency] Updated @fortawesome/free-brands-svg-icons to 5.4.0 ([pull request](https://github.com/gabrieltanchen/finance-web/pull/57)) ([commit](https://github.com/gabrieltanchen/finance-web/commit/c9429bdef2b6dfef3f6a3b0afa51c381d27a448e))
+* [devDependency] Updated @fortawesome/free-regular-svg-icons to 5.4.0 ([pull request](https://github.com/gabrieltanchen/finance-web/pull/58)) ([commit](https://github.com/gabrieltanchen/finance-web/commit/5d418921ccec58214ff603295c05b01040fcc6a0))
+* [devDependency] Updated @fortawesome/free-solid-svg-icons to 5.4.0 ([pull request](https://github.com/gabrieltanchen/finance-web/pull/58)) ([commit](https://github.com/gabrieltanchen/finance-web/commit/5d418921ccec58214ff603295c05b01040fcc6a0))
+* [devDependency] Updated babel-eslint to 10.0.1 ([pull request](https://github.com/gabrieltanchen/finance-web/pull/51)) ([commit](https://github.com/gabrieltanchen/finance-web/commit/ec670e8f5bd2ca8a3399561591ae3df42442a559))
+* [devDependency] Updated ember-cli-htmlbars to 3.0.1 ([pull request](https://github.com/gabrieltanchen/finance-web/pull/54)) ([commit](https://github.com/gabrieltanchen/finance-web/commit/349f10df428a88fcd827162a3409d072e8089f3e))
+* [devDependency] Updated ember-cli-htmlbars-inline-precompile to 1.0.4 ([pull request](https://github.com/gabrieltanchen/finance-web/pull/55)) ([commit](https://github.com/gabrieltanchen/finance-web/commit/874ec4f57d5489032bafc97b16b8d1cccb83b3a5))
+* [devDependency] Updated ember-source to 3.5.0 ([pull request](https://github.com/gabrieltanchen/finance-web/pull/60)) ([commit](https://github.com/gabrieltanchen/finance-web/commit/ec138d749971fa93189138c0e2ba885b5e5a4466))
+* [devDependency] Updated eslint-plugin-jsx-a11y to 6.1.2 ([pull request](https://github.com/gabrieltanchen/finance-web/pull/56)) ([commit](https://github.com/gabrieltanchen/finance-web/commit/0ed62f0a0cd823b111139abc38478a46cd31500f))
+
+***
+
 ## v0.2.0
 #### 26 September 2018
 * [feature] Categories ([pull request](https://github.com/gabrieltanchen/finance-web/pull/38)) ([commit](https://github.com/gabrieltanchen/finance-web/commit/332aabdb3a6d0716296586abd93d4d810ed81409))
